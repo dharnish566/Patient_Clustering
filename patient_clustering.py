@@ -21,7 +21,6 @@ kmeans = KMeans(n_clusters=3, n_init=20, random_state=123)
 kmeans_labels = kmeans.fit_predict(scaled)
 kmeans_score = silhouette_score(scaled, kmeans_labels)
 print(f"K-Means Silhouette Score: {round(kmeans_score, 4)}")
-
 # ========= Step 4: Gaussian Mixture (EM) =========
 gmm = GaussianMixture(n_components=3, random_state=123)
 gmm_labels = gmm.fit_predict(scaled)
